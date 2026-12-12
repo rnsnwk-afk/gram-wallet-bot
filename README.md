@@ -1,4 +1,20 @@
+<div align="center">
+
 # GRAM Wallet Bot
+
+**Кошелёк GRAM и USDT (TON) в Telegram на Rust с Mini App**
+
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![TON](https://img.shields.io/badge/TON-0098EA)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
+</div>
+
+<p align="center"><img src="assets/main-menu.png" width="720" alt="GRAM Wallet Bot"></p>
+
+## О проекте
 
 Кастодиальный кошелёк в Telegram на **Rust**: каждый Telegram ID получает свой постоянный адрес TON Wallet V4R2.
 
