@@ -1,0 +1,23 @@
+{
+  "name": "chains",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node usdt.test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@solana/web3.js": "1.99.0",
+    "@ston-fi/omniston-sdk": "0.8.13",
+    "@ton/core": "0.63.1",
+    "bitcoinjs-lib": "7.0.5",
+    "bs58": "6.0.0",
+    "ecpair": "3.0.2",
+    "ethers": "6.17.0",
+    "tiny-secp256k1": "2.2.5",
+    "tronweb": "6.5.2"
+  }
+}
