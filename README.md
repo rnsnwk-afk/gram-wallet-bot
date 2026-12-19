@@ -12,7 +12,13 @@
 
 <p align="center"><strong>Кошелёк GRAM и USDT (TON) в Telegram на Rust с Mini App</strong></p>
 
-<p align="center"><sub>Rust · Node.js · TON · SQLite · <a href="LICENSE">MIT</a></sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/TON-0098EA?logo=ton&logoColor=white" alt="TON">
+  <img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white" alt="SQLite">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
+</p>
 
 ## <a><img src="docs/readme/wallet.svg" width="35" alt="" align="absmiddle"></a>О проекте
 
