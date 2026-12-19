@@ -40,5 +40,5 @@ the on-demand JavaScript and CSS bundles. The Rust Mini App serves them from
 
 The component code comes from [DesignBookmark Motion](https://designbookmark.com/motion)
 and the upstream components credited in the inventory. Original attribution
-headers are retained. See the [Kokonut UI](dist/motion/licenses/kokonut.txt)
-and [SmoothUI](dist/motion/licenses/smoothui.txt) MIT licenses.
+headers are retained. See the [Kokonut UI](motion-react/src/vendor/licenses/kokonut.txt)
+and [SmoothUI](motion-react/src/vendor/licenses/smoothui.txt) MIT licenses.
